@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Viewport tag: makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E Anuradha - Portfolio</title>
+  <meta name="description" content="Portfolio of E Anuradha, 2nd-year B.Sc Computer Science student.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- defer: the script runs after the page has loaded -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER: logo + navigation menu -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main menu">
+      <a href="#about" class="logo">
+        <img src="images/logo.svg" alt="EA monogram logo" width="36" height="36">
+        <span>E Anuradha</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SCENE 1 - ABOUT: full-screen opening, like a film title -->
+    <section id="about" class="hero">
+      <!-- Black bars at top and bottom, like a cinema screen -->
+      <div class="letterbox top" aria-hidden="true"></div>
+      <div class="letterbox bottom" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">B.Sc Computer Science &middot; 2nd Year</p>
+        <h1 class="title">
+          <span class="line"><span>E Anuradha</span></span>
+        </h1>
+        <p class="intro">
+          A computer science student who codes in Java and C, builds for the web
+          and uses AI tools to learn faster. Looking for my first internship.
+        </p>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+
+      <a href="#skills" class="scroll-hint">Scroll</a>
+    </section>
+
+    <!-- SCENE 2 - SKILLS: cards laid out with CSS Grid -->
+    <section id="skills" class="scene light">
+      <div class="container">
+        <p class="scene-no reveal">Scene 02</p>
+        <h2 class="reveal">Skills</h2>
+        <ul class="cards">
+          <li class="card reveal"><h3>Java</h3><p>Object-oriented programming with classes and objects.</p></li>
+          <li class="card reveal"><h3>C</h3><p>Core programming: loops, arrays, functions and pointers.</p></li>
+          <li class="card reveal"><h3>Data Structures</h3><p>Stacks, queues, linked lists and trees.</p></li>
+          <li class="card reveal"><h3>DBMS</h3><p>Databases, tables and SQL queries.</p></li>
+          <li class="card reveal"><h3>Web Development</h3><p>Responsive pages with HTML and CSS.</p></li>
+          <li class="card reveal"><h3>AI Tools</h3><p>Using AI tools to research, learn and work faster.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SCENE 3 - PROJECTS: each project shown like a film chapter -->
+    <section id="projects" class="scene dark">
+      <div class="container">
+        <p class="scene-no reveal">Scene 03</p>
+        <h2 class="reveal">Projects</h2>
+        <ul class="projects">
+          <li class="project reveal">
+            <span class="chapter" aria-hidden="true">01</span>
+            <div>
+              <h3>Sophia &ndash; AI Humanoid Robot</h3>
+              <p>Researched the Sophia humanoid robot: how it works, the AI behind it and where it is used.</p>
+              <p class="tags">Research &middot; Artificial Intelligence</p>
+            </div>
+          </li>
+          <li class="project reveal">
+            <span class="chapter" aria-hidden="true">02</span>
+            <div>
+              <h3>Smart Learning &amp; Skill Development Platform</h3>
+              <p>Hackathon project: a platform that helps students learn and build new skills.</p>
+              <p class="tags">Hackathon &middot; Web Development</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SCENE 4 - CONTACT: email and LinkedIn -->
+    <section id="contact" class="scene light">
+      <div class="container center">
+        <p class="scene-no reveal">Scene 04</p>
+        <h2 class="reveal">Let's work together</h2>
+        <p class="reveal">I'm open to internships. Feel free to reach out.</p>
+        <ul class="contact-links reveal">
+          <li><a href="mailto:anuedithil23092007@gmail.com">Email me</a></li>
+          <li><a href="https://www.linkedin.com/in/edithil-anuradha-736ba8453">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER: ends like film credits -->
+  <footer class="site-footer">
+    <p class="the-end">The End &mdash; for now.</p>
+    <p>&copy; 2026 E Anuradha</p>
+  </footer>
+
+</body>
+</html>
